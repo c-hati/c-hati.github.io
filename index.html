@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>document.documentElement.classList.add("js");</script>
+<title>Chandan Hati · Theoretical particle physicist, IFIC València</title>
+<meta name="description" content="Chandan Hati, theoretical particle physicist at IFIC (CSIC – Universitat de València): neutrino masses, lepton and baryon number violation, flavour physics and the origin of matter.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f766e'/%3E%3Ctext x='32' y='41' font-family='Arial,Helvetica,sans-serif' font-size='25' font-weight='700' fill='white' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chandan Hati · Theoretical particle physicist">
+<meta property="og:description" content="Theoretical particle physicist at IFIC (CSIC – Universitat de València): neutrino masses, lepton and baryon number violation, flavour physics and the origin of matter.">
+<style>
+:root{
+  --maxw:900px; --radius:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  --bg:#f4f7f8; --surface:#ffffff; --text:#14181f; --muted:#56606d; --border:#e1e7eb;
+  --accent:#0f766e; --accent-soft:#e3f4f2; --link:#0e6b63; --badge-bg:#e4f3f1; --badge-text:#0b5c55;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0e1315; --surface:#151b1e; --text:#e6ecee; --muted:#9eabb1; --border:#253036;
+    --accent:#45cdbf; --accent-soft:#11302c; --link:#64dacd; --badge-bg:#133430; --badge-text:#a8ede5;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.small{font-size:14.5px}
+.muted{color:var(--muted)}
+
+/* ---------- header & navigation ---------- */
+.site-header{padding:44px 0 30px;background:var(--surface);border-bottom:1px solid var(--border)}
+.hero{display:flex;gap:28px;align-items:center}
+.avatar{flex:0 0 116px;width:116px;height:116px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:600 36px/1 var(--font);border:1px solid var(--border);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;margin:0 0 4px;letter-spacing:-.015em}
+.role{margin:0;font-size:19px;color:var(--accent);font-weight:600}
+.affil{margin:6px 0 16px;color:var(--muted);font-size:15.5px;line-height:1.5}
+.quicklinks{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.btn{display:inline-block;padding:6px 13px;border:1px solid var(--border);border-radius:999px;font:500 14px/1.4 var(--font);color:var(--text);background:var(--bg)}
+.btn:hover{border-color:var(--link);color:var(--link);text-decoration:none}
+.topnav{position:sticky;top:0;z-index:10;background:var(--bg);background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.topnav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding-top:7px;padding-bottom:7px}
+.topnav .wrap::-webkit-scrollbar{display:none}
+.topnav a{white-space:nowrap;padding:6px 11px;border-radius:8px;color:var(--muted);font:500 15px/1.4 var(--font)}
+.topnav a:hover{color:var(--text);background:var(--accent-soft);text-decoration:none}
+
+/* ---------- sections ---------- */
+section{padding:46px 0 6px}
+h2{font-size:27px;line-height:1.25;margin:0 0 16px;letter-spacing:-.01em}
+h3{font-size:19px;line-height:1.3;margin:30px 0 10px}
+.lead{font-size:18px}
+p{margin:0 0 14px}
+sub,sup{line-height:0;font-size:.74em}
+
+/* research */
+.themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 4px}
+.theme{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px}
+.theme .num{font:700 12.5px/1 var(--font);color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+.theme h3{margin:8px 0 6px;font-size:18px}
+.theme p{margin:0;font-size:15.5px}
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);padding:13px 18px;border-radius:0 var(--radius) var(--radius) 0;margin:18px 0 4px;font-size:15.5px}
+.callout p{margin:0}
+.item .callout.note{margin:10px 0 2px;padding:10px 14px;font-size:14.5px}
+
+/* leadership */
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:9px 0;border-bottom:1px solid var(--border);font-size:15.5px}
+ul.clean li:last-child{border-bottom:0}
+.when{color:var(--muted);white-space:nowrap}
+.theses li .topic{display:block;color:var(--muted);font-style:italic;font-size:15px}
+.name-list{font-size:15.5px}
+.name-list strong{white-space:nowrap}
+ul.clean.gap{margin-top:14px;border-top:1px solid var(--border)}
+.pi-line{margin:0 0 12px;font-size:15.5px}
+.table-wrap{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--border)}
+th{font:600 12.5px/1.4 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--accent-soft)}
+tbody tr:last-child td{border-bottom:0}
+td.yrs{white-space:nowrap;color:var(--muted);font-size:14px}
+td.amt{white-space:nowrap}
+.sub{display:block;color:var(--muted);font-size:13.5px;margin-top:2px}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px;font:600 13px/1.7 var(--font);white-space:nowrap}
+.pill.pi{background:var(--accent);color:var(--surface)}
+.pill.pr{padding:0;border-radius:0;white-space:normal;color:var(--muted);font-weight:500;font-size:14px;line-height:1.5}
+
+/* publications & talks */
+.counts{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}
+.count{background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:4px 13px;font:500 14px/1.5 var(--font);color:var(--text)}
+.count b{color:var(--accent)}
+a.count:hover{border-color:var(--link);text-decoration:none}
+ol.list{list-style:none;padding:0;margin:0}
+.item{display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid var(--border)}
+.item:last-child{border-bottom:0}
+ol.list[data-prefix]{counter-reset:n}
+ol.list[data-prefix] > .item{counter-increment:n}
+ol.list[data-prefix] > .item::before{font:600 13px/1.95 var(--font);color:var(--muted)}
+ol.list[data-prefix="J"] > .item::before{content:"J" counter(n)}
+ol.list[data-prefix="P"] > .item::before{content:"P" counter(n)}
+ol.list[data-prefix="C"] > .item::before{content:"C" counter(n)}
+ol.list[data-prefix="R"] > .item::before{content:"R" counter(n)}
+.item .title{margin:0;font-weight:600;line-height:1.45}
+.item .authors{margin:3px 0 0;font-size:15px;color:var(--muted)}
+.item .authors .me{color:var(--text);font-weight:600}
+.item .ref{margin:2px 0 0;font-size:15px}
+.item .extra{margin:2px 0 0;font-size:14.5px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.badge{display:inline-block;font:600 12.5px/1 var(--font);padding:6px 9px;border-radius:6px;background:var(--badge-bg);color:var(--badge-text);border:1px solid transparent}
+.badge:hover{border-color:var(--link);text-decoration:none}
+.talk{grid-template-columns:118px minmax(0,1fr)}
+.talk time{font:600 13.5px/1.75 var(--font);color:var(--muted)}
+
+/* contact & footer */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;font-size:16px}
+address{font-style:normal;line-height:1.65}
+footer{margin-top:52px;padding:22px 0 42px;border-top:1px solid var(--border);color:var(--muted);font-size:14px}
+
+
+/* ---------- pages (one file, one page shown at a time) ---------- */
+html.js .page{display:none}
+html.js .page.active{display:block}
+.page{padding-bottom:10px}
+.page > section:first-child{padding-top:40px}
+.topnav a[aria-current="page"]{color:var(--accent);background:var(--accent-soft)}
+.site-header .name-link{color:inherit}
+.site-header .name-link:hover{text-decoration:none}
+
+/* ---------- small screens ---------- */
+@media (max-width:760px){
+  colgroup{display:none}
+  .contact{grid-template-columns:1fr;gap:10px}
+  .table-wrap{border:0;background:transparent;overflow:visible}
+  table,thead,tbody,tr,td{display:block}
+  thead{display:none}
+  tbody tr{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:8px 0;margin-bottom:10px}
+  td{border:0;padding:5px 14px}
+  td.yrs,td.amt{white-space:normal}
+  td::before{content:attr(data-label);display:block;font:600 11.5px/1.5 var(--font);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .topnav .wrap{flex-wrap:wrap;overflow-x:visible;row-gap:2px}
+  .topnav a{padding:5px 9px}
+  html{scroll-padding-top:104px}
+  body{font-size:16px}
+  .hero{flex-direction:column;align-items:flex-start;gap:16px}
+  .avatar{flex-basis:auto;width:92px;height:92px;font-size:28px}
+  .themes{grid-template-columns:1fr}
+  .item,.talk{grid-template-columns:minmax(0,1fr);gap:2px}
+  h2{font-size:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="site-header">
+  <div class="wrap hero">
+    <!-- PHOTO: upload photo.jpg next to this file and replace the next line with
+         <div class="avatar"><img src="photo.jpg" alt="Chandan Hati"></div> -->
+    <div class="avatar" aria-hidden="true">CH</div>
+    <div>
+      <h1><a class="name-link" href="#home">Chandan Hati</a></h1>
+      <p class="role">Theoretical particle physicist</p>
+      <p class="affil">CDEIGENT Distinguished Researcher (Generalitat Valenciana, Plan Gen-T)<br>Instituto de Física Corpuscular (IFIC), CSIC – Universitat de València</p>
+      <p class="quicklinks">
+        <a class="btn" data-email href="#contact">Email</a>
+        <a class="btn" href="https://inspirehep.net/authors/1422120">INSPIRE</a>
+        <a class="btn" href="https://orcid.org/0000-0003-4033-0082">ORCID</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<nav class="topnav" aria-label="Pages">
+  <div class="wrap">
+    <a href="#home">Home</a>
+    <a href="#publications">Publications</a>
+    <a href="#talks">Talks</a>
+    <a href="#funding">Funding</a>
+    <a href="#mentoring">Mentoring and community service</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<div class="page" id="page-home" data-title="Chandan Hati · Theoretical particle physicist, IFIC València">
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">I am a theoretical particle physicist at the Instituto de Física Corpuscular (IFIC), a joint centre of CSIC and the Universitat de València. Since 2023 I have led my own research project there, funded by the Generalitat Valenciana (CDEIGENT, Plan Gen-T). I work at the interface between theory and experiment, developing predictions for physics beyond the Standard Model and new ways to test them in the laboratory, at colliders and in cosmology.</p>
+    <p>I received my PhD from IIT Gandhinagar in 2017 for research carried out at the Physical Research Laboratory, Ahmedabad, under the supervision of Prof. Utpal Sarkar. Before joining IFIC, I held postdoctoral positions at the Laboratoire de Physique de Clermont (CNRS), the Technical University of Munich and the Université libre de Bruxelles.</p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="lead">Why do neutrinos have mass? Are they their own antiparticles? Why is the Universe made of matter rather than antimatter? What is dark matter? My research looks for answers that experiments can test, across four connected themes.</p>
+    <div class="themes">
+      <article class="theme">
+        <div class="num">Theme 1</div>
+        <h3>Neutrino masses: precision effective field theories and model building</h3>
+        <p>How different mechanisms for neutrino masses show up at different energies, using effective field theories and symmetry-based model building to make precise and testable predictions across multi-frontier experiments.</p>
+      </article>
+      <article class="theme">
+        <div class="num">Theme 2</div>
+        <h3>Lepton and baryon number violation across all frontiers</h3>
+        <p>Neutrinoless double beta decay, nucleon decay and other rare processes as direct windows onto new physics, including signatures of light and long-lived particles that standard searches can miss.</p>
+      </article>
+      <article class="theme">
+        <div class="num">Theme 3</div>
+        <h3>Flavour and other precision observables</h3>
+        <p>Rare meson decays, charged-lepton flavour violation, and other low-energy loop precision observables as complementary probes of the same physics.</p>
+      </article>
+      <article class="theme">
+        <div class="num">Theme 4</div>
+        <h3>Mechanisms for the origin of matter–antimatter asymmetry and their tests</h3>
+        <p>How the matter–antimatter asymmetry and dark matter could have formed in the early Universe, and how to test these mechanisms at colliders, in rare processes and through gravitational waves.</p>
+      </article>
+    </div>
+  </div>
+</section>
+</div>
+
+<div class="page" id="page-publications" data-title="Publications · Chandan Hati">
+<section id="publications-s">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="counts">
+      <span class="count"><b data-count="journal">38</b> journal articles</span>
+      <span class="count"><b data-count="preprints">5</b> preprints</span>
+      <span class="count"><b data-count="proceedings">12</b> conference proceedings</span>
+      <span class="count"><b data-count="reports">5</b> collaboration reports</span>
+      <a class="count" href="https://inspirehep.net/authors/1422120">Full record on INSPIRE ↗</a>
+    </div>
+
+    <h3>Journal articles</h3>
+    <!-- To add a paper: copy one <li class="item"> ... </li> block, paste it at the top of the list below and edit it.
+         The labels (J1, J2, ...) and the counts at the top of this page update automatically. -->
+    <ol class="list" id="list-journal" data-prefix="J">
+      <li class="item"><div>
+        <p class="title">Keeping It Renormalizable: Minimal Baryogenesis induced Asymmetric Dark Matter</p>
+        <p class="authors">M. Escudero, T. Hambye, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>Phys. Rev. D</i> (Letter) 114 (2026) L091703</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/yxt1-bdx7">DOI</a><a class="badge" href="https://arxiv.org/abs/2511.10731">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Cartography of LNV dim-9 SMEFT: implications for radiative neutrino masses and 0νββ</p>
+        <p class="authors">F. Esser, L. Gráf, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>JHEP</i> 07 (2026) 206</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP07(2026)206">DOI</a><a class="badge" href="https://arxiv.org/abs/2602.18395">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Long-lived HNLs via ALP portal at the LHC</p>
+        <p class="authors">R. Beltrán, <span class="me">C. Hati</span>, M. Hirsch, A. Martín-Galán</p>
+        <p class="ref"><i>JHEP</i> 03 (2026) 233</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP03(2026)233">DOI</a><a class="badge" href="https://arxiv.org/abs/2510.26946">arXiv</a></div>
+      </div></li>
+      <li class="item" id="loop-effects-lnv"><div>
+        <p class="title">Importance of loop effects in probing lepton number violation</p>
+        <p class="authors">L. Gráf, <span class="me">C. Hati</span>, A. Martín-Galán, O. Scholer</p>
+        <p class="ref"><i>Phys. Rev. D</i> 113 (2026) 035031</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/j8y1-89p5">DOI</a><a class="badge" href="https://arxiv.org/abs/2504.00081">arXiv</a></div>
+        <div class="callout note"><p><strong>Public code.</strong> Results of our papers <a class="ref" href="#loop-effects-lnv">[J4]</a> and <a class="ref" href="#flavorful-lnv-smeft">[P1]</a> will be included in νDoBe 2.0, the next version of the public Python code for neutrinoless double beta decay (<a href="https://github.com/OScholer/nudobe">github.com/OScholer/nudobe</a>), which adds meson decays and full three-generation flavour-mixing running.</p></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Radiative neutrino masses from dim-7 SMEFT: a simplified multi-scale approach</p>
+        <p class="authors">K. Fridell, L. Gráf, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>JHEP</i> 09 (2025) 050</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP09(2025)050">DOI</a><a class="badge" href="https://arxiv.org/abs/2412.14268">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Sphaleron freeze-in baryogenesis with gravitational waves from the QCD transition</p>
+        <p class="authors">F. Gao, J. Harz, <span class="me">C. Hati</span>, Y. Lu, I. M. Oldengott, G. White</p>
+        <p class="ref"><i>Phys. Lett. B</i> 869 (2025) 139849</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1016/j.physletb.2025.139849">DOI</a><a class="badge" href="https://arxiv.org/abs/2309.00672">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Baryogenesis and first-order QCD transition with gravitational waves from a large lepton asymmetry</p>
+        <p class="authors">F. Gao, J. Harz, <span class="me">C. Hati</span>, Y. Lu, I. M. Oldengott, G. White</p>
+        <p class="ref"><i>JHEP</i> 06 (2025) 247</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP06(2025)247">DOI</a><a class="badge" href="https://arxiv.org/abs/2407.17549">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">The QCD axion, colour-mediated neutrino masses, and <i>B</i><sup>+</sup> → <i>K</i><sup>+</sup> + <i>E</i><sub>miss</sub> anomaly</p>
+        <p class="authors"><span class="me">C. Hati</span>, J. Leite, N. Nath, J. W. F. Valle</p>
+        <p class="ref"><i>Phys. Rev. D</i> 111 (2025) 015038</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.111.015038">DOI</a><a class="badge" href="https://arxiv.org/abs/2408.00060">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Noncanonical nucleon decays as window into light new physics</p>
+        <p class="authors">K. Fridell, <span class="me">C. Hati</span>, V. Takhistov</p>
+        <p class="ref"><i>Phys. Rev. D</i> (Letter) 110 (2024) L031701</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.110.L031701">DOI</a><a class="badge" href="https://arxiv.org/abs/2312.13740">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing heavy neutrino magnetic moments at the LHC using long-lived particle searches</p>
+        <p class="authors">R. Beltrán, P. D. Bolton, F. F. Deppisch, <span class="me">C. Hati</span>, M. Hirsch</p>
+        <p class="ref"><i>JHEP</i> 07 (2024) 153</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP07(2024)153">DOI</a><a class="badge" href="https://arxiv.org/abs/2405.08877">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing lepton number violation: a comprehensive survey of dimension-7 SMEFT</p>
+        <p class="authors">K. Fridell, L. Gráf, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>JHEP</i> 05 (2024) 154</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP05(2024)154">DOI</a><a class="badge" href="https://arxiv.org/abs/2306.08709">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing Active-Sterile Neutrino Transition Magnetic Moments with Photon Emission from CEνNS</p>
+        <p class="authors">P. D. Bolton, F. F. Deppisch, K. Fridell, J. Harz, <span class="me">C. Hati</span>, S. Kulkarni</p>
+        <p class="ref"><i>Phys. Rev. D</i> 106 (2022) 035036</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.106.035036">DOI</a><a class="badge" href="https://arxiv.org/abs/2110.02233">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Scotogenic neutrino masses with gauged matter parity and gauge coupling unification</p>
+        <p class="authors">A. E. C. Hernández, <span class="me">C. Hati</span>, S. Kovalenko, J. W. F. Valle, C. A. Vaquera-Araujo</p>
+        <p class="ref"><i>JHEP</i> 03 (2022) 034</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP03(2022)034">DOI</a><a class="badge" href="https://arxiv.org/abs/2109.05029">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">The fate of <i>V</i><sub>1</sub> vector leptoquarks: the impact of future flavour data</p>
+        <p class="authors"><span class="me">C. Hati</span>, J. Kriewald, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>Eur. Phys. J. C</i> 81 (2021) 1066</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjc/s10052-021-09824-z">DOI</a><a class="badge" href="https://arxiv.org/abs/2012.05883">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing baryogenesis with neutron-antineutron oscillations</p>
+        <p class="authors">K. Fridell, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>JHEP</i> 11 (2021) 185</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP11(2021)185">DOI</a><a class="badge" href="https://arxiv.org/abs/2105.06487">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Anomalies in <sup>8</sup>Be nuclear transitions and (<i>g</i> − 2)<sub><i>e</i>,<i>μ</i></sub>: towards a minimal combined explanation</p>
+        <p class="authors"><span class="me">C. Hati</span>, J. Kriewald, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>JHEP</i> 07 (2020) 235</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP07(2020)235">DOI</a><a class="badge" href="https://arxiv.org/abs/2005.00028">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing new physics with long-range neutrino interactions: an effective field theory approach</p>
+        <p class="authors">P. D. Bolton, F. F. Deppisch, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>JHEP</i> 07 (2020) 013</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP07(2020)013">DOI</a><a class="badge" href="https://arxiv.org/abs/2004.08328">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title"><i>B</i> − <i>L</i> violating nucleon decays as a probe of leptoquarks and implications for baryogenesis</p>
+        <p class="authors"><span class="me">C. Hati</span>, U. Sarkar</p>
+        <p class="ref"><i>Nucl. Phys. B</i> 954 (2020) 114985</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1016/j.nuclphysb.2020.114985">DOI</a><a class="badge" href="https://arxiv.org/abs/1805.06081">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">A nonunitary interpretation for a single vector leptoquark combined explanation to the B-decay anomalies</p>
+        <p class="authors"><span class="me">C. Hati</span>, J. Kriewald, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>JHEP</i> 12 (2019) 006</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP12(2019)006">DOI</a><a class="badge" href="https://arxiv.org/abs/1907.05511">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Interference effects in LNV and LFV semileptonic decays: the Majorana hypothesis</p>
+        <p class="authors">A. Abada, <span class="me">C. Hati</span>, X. Marcano, A. M. Teixeira</p>
+        <p class="ref"><i>JHEP</i> 09 (2019) 017</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP09(2019)017">DOI</a><a class="badge" href="https://arxiv.org/abs/1904.05367">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Alternative formulation of left-right symmetry with <i>B</i> − <i>L</i> conservation and purely Dirac neutrinos</p>
+        <p class="authors">P. D. Bolton, F. F. Deppisch, <span class="me">C. Hati</span>, S. Patra, U. Sarkar</p>
+        <p class="ref"><i>Phys. Rev. D</i> 100 (2019) 035013</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.100.035013">DOI</a><a class="badge" href="https://arxiv.org/abs/1902.05802">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Neutrinoless Double-β Decay with Nonstandard Majoron Emission</p>
+        <p class="authors">R. Cepedello, F. F. Deppisch, L. González, <span class="me">C. Hati</span>, M. Hirsch</p>
+        <p class="ref"><i>Phys. Rev. Lett.</i> 122 (2019) 181801</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevLett.122.181801">DOI</a><a class="badge" href="https://arxiv.org/abs/1811.00031">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Reconciling B-meson decay anomalies with neutrino masses, dark matter and constraints from flavour violation</p>
+        <p class="authors"><span class="me">C. Hati</span>, G. Kumar, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>JHEP</i> 11 (2018) 011</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP11(2018)011">DOI</a><a class="badge" href="https://arxiv.org/abs/1806.10146">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Neutrino Masses and Leptogenesis in Left–Right Symmetric Models: A Review From a Model Building Perspective</p>
+        <p class="authors"><span class="me">C. Hati</span>, S. Patra, P. Pritimita, U. Sarkar</p>
+        <p class="ref"><i>Front. Phys.</i> 6 (2018) 19 · Review</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.3389/fphy.2018.00019">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Neutrinoless double beta decay in left-right symmetric models with a universal seesaw mechanism</p>
+        <p class="authors">F. F. Deppisch, <span class="me">C. Hati</span>, S. Patra, P. Pritimita, U. Sarkar</p>
+        <p class="ref"><i>Phys. Rev. D</i> 97 (2018) 035005</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.97.035005">DOI</a><a class="badge" href="https://arxiv.org/abs/1701.02107">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Scrutinizing R-parity violating interactions in light of <i>R</i><sub><i>K</i><sup>(∗)</sup></sub> data</p>
+        <p class="authors">D. Das, <span class="me">C. Hati</span>, G. Kumar, N. Mahajan</p>
+        <p class="ref"><i>Phys. Rev. D</i> 96 (2017) 095033</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.96.095033">DOI</a><a class="badge" href="https://arxiv.org/abs/1705.09188">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Towards gauge coupling unification in left-right symmetric SU(3)<sub>c</sub> × SU(3)<sub>L</sub> × SU(3)<sub>R</sub> × U(1)<sub>X</sub> theories</p>
+        <p class="authors"><span class="me">C. Hati</span>, S. Patra, M. Reig, J. W. F. Valle, C. A. Vaquera-Araujo</p>
+        <p class="ref"><i>Phys. Rev. D</i> 96 (2017) 015004</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.96.015004">DOI</a><a class="badge" href="https://arxiv.org/abs/1703.09647">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">331 Models and Grand Unification: From Minimal SU(5) to Minimal SU(6)</p>
+        <p class="authors">F. F. Deppisch, <span class="me">C. Hati</span>, S. Patra, U. Sarkar, J. W. F. Valle</p>
+        <p class="ref"><i>Phys. Lett. B</i> 762 (2016) 432–440</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1016/j.physletb.2016.10.002">DOI</a><a class="badge" href="https://arxiv.org/abs/1608.05334">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Towards a unified explanation of <i>R</i><sub><i>D</i><sup>(∗)</sup></sub>, <i>R</i><sub><i>K</i></sub> and (<i>g</i> − 2)<sub><i>μ</i></sub> anomalies in a left-right model with leptoquarks</p>
+        <p class="authors">D. Das, <span class="me">C. Hati</span>, G. Kumar, N. Mahajan</p>
+        <p class="ref"><i>Phys. Rev. D</i> 94 (2016) 055034</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.94.055034">DOI</a><a class="badge" href="https://arxiv.org/abs/1605.06313">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Implications of the diphoton excess on left–right models and gauge unification</p>
+        <p class="authors">F. F. Deppisch, <span class="me">C. Hati</span>, S. Patra, P. Pritimita, U. Sarkar</p>
+        <p class="ref"><i>Phys. Lett. B</i> 757 (2016) 223–230</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1016/j.physletb.2016.03.081">DOI</a><a class="badge" href="https://arxiv.org/abs/1601.00952">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Moduli induced cogenesis of baryon asymmetry and dark matter</p>
+        <p class="authors">M. Dhuria, <span class="me">C. Hati</span>, U. Sarkar</p>
+        <p class="ref"><i>Phys. Lett. B</i> 756 (2016) 376–383</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1016/j.physletb.2016.03.018">DOI</a><a class="badge" href="https://arxiv.org/abs/1508.04144">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Neutrino dark energy and leptogenesis with TeV scale triplets</p>
+        <p class="authors"><span class="me">C. Hati</span>, U. Sarkar</p>
+        <p class="ref"><i>Eur. Phys. J. C</i> 76 (2016) 236</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjc/s10052-016-4089-6">DOI</a><a class="badge" href="https://arxiv.org/abs/1511.02874">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Explaining the diphoton excess in Alternative Left-Right Symmetric Model</p>
+        <p class="authors"><span class="me">C. Hati</span></p>
+        <p class="ref"><i>Phys. Rev. D</i> 93 (2016) 075002</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.93.075002">DOI</a><a class="badge" href="https://arxiv.org/abs/1601.02457">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title"><i>B̄</i> → <i>D</i><sup>(∗)</sup><i>τν̄</i> excesses in ALRSM constrained from <i>B</i>, <i>D</i> decays and <i>D</i><sup>0</sup> − <i>D̄</i><sup>0</sup> mixing</p>
+        <p class="authors"><span class="me">C. Hati</span>, G. Kumar, N. Mahajan</p>
+        <p class="ref"><i>JHEP</i> 01 (2016) 117</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/JHEP01(2016)117">DOI</a><a class="badge" href="https://arxiv.org/abs/1511.03290">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Explaining the CMS excesses, baryogenesis and neutrino masses in <i>E</i><sub>6</sub> motivated U(1)<sub><i>N</i></sub> model</p>
+        <p class="authors">M. Dhuria, <span class="me">C. Hati</span>, U. Sarkar</p>
+        <p class="ref"><i>Phys. Rev. D</i> 93 (2016) 015001</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.93.015001">DOI</a><a class="badge" href="https://arxiv.org/abs/1507.08297">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">The <i>eejj</i> Excess Signal at the LHC and Constraints on Leptogenesis</p>
+        <p class="authors">M. Dhuria, <span class="me">C. Hati</span>, R. Rangarajan, U. Sarkar</p>
+        <p class="ref"><i>JCAP</i> 09 (2015) 035</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1088/1475-7516/2015/9/035">DOI</a><a class="badge" href="https://arxiv.org/abs/1502.01695">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Falsifying leptogenesis for a TeV scale <i>W</i><sub><i>R</i></sub><sup>±</sup> at the LHC</p>
+        <p class="authors">M. Dhuria, <span class="me">C. Hati</span>, R. Rangarajan, U. Sarkar</p>
+        <p class="ref"><i>Phys. Rev. D</i> (Rapid Comm.) 92 (2015) 031701</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.92.031701">DOI</a><a class="badge" href="https://arxiv.org/abs/1503.07198">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Explaining the CMS <i>eejj</i> and <i>e</i> missing <i>p</i><sub>T</sub> <i>jj</i> excess and leptogenesis in superstring inspired <i>E</i><sub>6</sub> models</p>
+        <p class="authors">M. Dhuria, <span class="me">C. Hati</span>, R. Rangarajan, U. Sarkar</p>
+        <p class="ref"><i>Phys. Rev. D</i> 91 (2015) 055010</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1103/PhysRevD.91.055010">DOI</a><a class="badge" href="https://arxiv.org/abs/1501.04815">arXiv</a></div>
+      </div></li>
+    </ol>
+
+    <h3>Preprints</h3>
+    <ol class="list" id="list-preprints" data-prefix="P">
+      <li class="item" id="flavorful-lnv-smeft"><div>
+        <p class="title">Flavorful Lepton-Number-Violating SMEFT: Loop Mixing, 0νββ and Rare Meson Decays</p>
+        <p class="authors">L. Gráf, <span class="me">C. Hati</span>, A. Martín-Galán, O. Scholer</p>
+        <p class="ref">Preprint (2026)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2609.28382">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Displaced Signals from Long-lived Particles in Neutrinoless Double Beta Decay</p>
+        <p class="authors">P. D. Bolton, N. I. Boudjema, F. F. Deppisch, <span class="me">C. Hati</span>, C. Majumdar</p>
+        <p class="ref">Preprint (2026)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2609.05352">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Echoes of Nucleon Decay from Long-Lived Particles</p>
+        <p class="authors">P. Adolf, <span class="me">C. Hati</span>, M. Hirsch, V. Takhistov</p>
+        <p class="ref">Preprint (2026)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2605.21583">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Impact of Bound State Formation on Baryogenesis</p>
+        <p class="authors">M. Becker, K. Fridell, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref">Preprint (2024)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2408.08361">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">A minimal model of TeV scale WIMPy leptogenesis</p>
+        <p class="authors">A. Dasgupta, <span class="me">C. Hati</span>, S. Patra, U. Sarkar</p>
+        <p class="ref">Preprint (2016)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/1605.01292">arXiv</a></div>
+      </div></li>
+    </ol>
+
+    <h3>Conference proceedings</h3>
+    <ol class="list" id="list-proceedings" data-prefix="C">
+      <li class="item"><div>
+        <p class="title">Radiative Neutrino Masses from LNV SMEFT operators: Beyond Cutoff Regularisation</p>
+        <p class="authors"><span class="me">C. Hati</span></p>
+        <p class="ref"><i>PoS</i> MEDEX2025 (2025) 008</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.22323/1.495.0008">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Distinguishing Dirac vs Majorana Neutrinos at CEνNS experiments</p>
+        <p class="authors"><span class="me">C. Hati</span>, P. Bolton, F. F. Deppisch, K. Fridell, J. Harz, S. Kulkarni</p>
+        <p class="ref"><i>PoS</i> EPS-HEP2021 (2022) 225</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.22323/1.398.0225">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">A combined explanation of the B-decay anomalies with a single vector leptoquark</p>
+        <p class="authors">J. Kriewald, <span class="me">C. Hati</span>, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>PoS</i> ICHEP2020 (2021) 258</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.22323/1.390.0258">DOI</a><a class="badge" href="https://arxiv.org/abs/2012.06315">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Neutron-antineutron oscillations as a probe of baryogenesis</p>
+        <p class="authors">K. Fridell, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>J. Phys. Conf. Ser.</i> 2156 (2021) 012015</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1088/1742-6596/2156/1/012015">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Transition neutrino magnetic moments in CEνNS</p>
+        <p class="authors">P. D. Bolton, F. F. Deppisch, K. Fridell, J. Harz, <span class="me">C. Hati</span>, S. Kulkarni</p>
+        <p class="ref"><i>J. Phys. Conf. Ser.</i> 2156 (2021) 012218</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1088/1742-6596/2156/1/012218">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Leptoquarks facing flavour tests and <i>b</i> → <i>sℓℓ</i> after Moriond 2021</p>
+        <p class="authors">J. Kriewald, <span class="me">C. Hati</span>, J. Orloff, A. M. Teixeira</p>
+        <p class="ref">Moriond EW 2021 proceedings</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2104.00015">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Probing Baryogenesis using Neutron-Anti-Neutron Oscillation</p>
+        <p class="authors">K. Fridell, J. Harz, <span class="me">C. Hati</span></p>
+        <p class="ref"><i>PoS</i> ICHEP2020 (2021) 243</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.22323/1.390.0243">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Interference effects in semileptonic decays from heavy Majorana neutrinos</p>
+        <p class="authors">X. Marcano, A. Abada, <span class="me">C. Hati</span>, A. M. Teixeira</p>
+        <p class="ref"><i>PoS</i> EPS-HEP2019 (2020) 410</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.22323/1.364.0410">DOI</a><a class="badge" href="https://arxiv.org/abs/1909.12060">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Reconciling B-meson Anomalies, Neutrino Masses and Dark Matter</p>
+        <p class="authors">G. Kumar, <span class="me">C. Hati</span>, J. Orloff, A. M. Teixeira</p>
+        <p class="ref"><i>Springer Proc. Phys.</i> 234 (2019) 417–423</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/978-3-030-29622-3_57">DOI</a><a class="badge" href="https://arxiv.org/abs/1811.10927">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Connecting <i>b</i> → <i>sℓℓ</i> anomalies to neutrino masses, dark matter and charged lepton flavour violation</p>
+        <p class="authors"><span class="me">C. Hati</span>, G. Kumar, J. Orloff, A. M. Teixeira</p>
+        <p class="ref">Moriond EW 2019 proceedings, pp. 321–326</p>
+        <div class="links"><a class="badge" href="https://inspirehep.net/literature/1800638">INSPIRE</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">SU(6) Grand Unification of 3-3-1 Model</p>
+        <p class="authors">F. F. Deppisch, <span class="me">C. Hati</span>, S. Patra, U. Sarkar, J. W. F. Valle</p>
+        <p class="ref"><i>Springer Proc. Phys.</i> 203 (2018) 377–380</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/978-3-319-73171-1_87">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">Explaining <i>R</i>(<i>D</i><sup>(∗)</sup>), <i>R</i><sub><i>K</i></sub> and (<i>g</i> − 2)<sub><i>μ</i></sub> in a <i>E</i><sub>6</sub> Motivated Left-Right Model</p>
+        <p class="authors">D. Das, <span class="me">C. Hati</span>, G. Kumar, N. Mahajan</p>
+        <p class="ref"><i>Springer Proc. Phys.</i> 203 (2018) 373–375</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1007/978-3-319-73171-1_86">DOI</a></div>
+      </div></li>
+    </ol>
+
+    <h3>Collaboration reports and white papers</h3>
+    <ol class="list" id="list-reports" data-prefix="R">
+      <li class="item"><div>
+        <p class="title">New Ideas in Baryogenesis: A Snowmass White Paper</p>
+        <p class="authors">N. Blinov et al. (including <span class="me">C. Hati</span>)</p>
+        <p class="ref">Snowmass 2021 White Paper (2022)</p>
+        <p class="extra">Contribution: section 3.2, Probing High-Scale Baryogenesis with Neutron–Antineutron Oscillations (with K. Fridell, J. Harz and B. Shakya)</p>
+        <div class="links"><a class="badge" href="https://arxiv.org/abs/2203.05010">arXiv</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">HE-LHC: The High-Energy Large Hadron Collider</p>
+        <p class="authors">A. Abada et al. (FCC Collaboration; including <span class="me">C. Hati</span>)</p>
+        <p class="ref"><i>Eur. Phys. J. ST</i> 228 (2019) 1109–1382</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjst/e2019-900088-6">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">FCC-hh: The Hadron Collider</p>
+        <p class="authors">A. Abada et al. (FCC Collaboration; including <span class="me">C. Hati</span>)</p>
+        <p class="ref"><i>Eur. Phys. J. ST</i> 228 (2019) 755–1107</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjst/e2019-900087-0">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">FCC Physics Opportunities</p>
+        <p class="authors">A. Abada et al. (FCC Collaboration; including <span class="me">C. Hati</span>)</p>
+        <p class="ref"><i>Eur. Phys. J. C</i> 79 (2019) 474</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjc/s10052-019-6904-3">DOI</a></div>
+      </div></li>
+      <li class="item"><div>
+        <p class="title">FCC-ee: The Lepton Collider</p>
+        <p class="authors">A. Abada et al. (FCC Collaboration; including <span class="me">C. Hati</span>)</p>
+        <p class="ref"><i>Eur. Phys. J. ST</i> 228 (2019) 261–623</p>
+        <div class="links"><a class="badge" href="https://doi.org/10.1140/epjst/e2019-900045-4">DOI</a></div>
+      </div></li>
+    </ol>
+  </div>
+</section>
+</div>
+
+<div class="page" id="page-talks" data-title="Talks · Chandan Hati">
+<section id="talks-s">
+  <div class="wrap">
+    <h2>Talks</h2>
+
+    <h3>Invited plenary and discussion-leader talks</h3>
+    <!-- To add a talk: copy one <li class="item talk"> ... </li> block, paste it at the top of the list below and edit it. -->
+    <ol class="list" id="list-invited">
+      <li class="item talk"><time datetime="2026-03-19">19 Mar 2026</time><div>
+        <p class="title">Minimal genesis of asymmetric dark matter</p>
+        <p class="extra">Invited plenary · Moriond Electroweak 2026, La Thuile, Italy</p>
+        <div class="links"><a class="badge" href="https://indico.in2p3.fr/event/39055/contributions/170273/">Indico</a><a class="badge" href="https://indico.in2p3.fr/event/39055/contributions/170273/attachments/100453/155739/6_CHati-v1.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2025-09">Sep 2025</time><div>
+        <p class="title">Beyond PMNS with Lepton Number Violation</p>
+        <p class="extra">Invited plenary · NuFact 2025, Liverpool, UK</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/1528564/contributions/6642706/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2025-06">Jun 2025</time><div>
+        <p class="title">EFT Approach to Radiative Neutrino Masses: Beyond Cut-off Regularisation</p>
+        <p class="extra">Invited plenary · MEDEX 2025, Prague, Czech Republic</p>
+        <div class="links"><a class="badge" href="https://indico.utef.cvut.cz/event/46/contributions/1607/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2025-02">Feb 2025</time><div>
+        <p class="title">Towards a more accurate EFT approach to Neutrino Masses</p>
+        <p class="extra">Invited plenary · ICFHEP 2025, IIT Bhilai, India</p>
+        <div class="links"><a class="badge" href="https://events.iitbhilai.ac.in/icfhep2025/">Conference</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-10-15">15 Oct 2024</time><div>
+        <p class="title">Effective Field Theory approach to Lepton and Baryon Number violation</p>
+        <p class="extra">Invited plenary · PPC 2024, IIT Hyderabad, India</p>
+        <div class="links"><a class="badge" href="https://indico.global/event/8004/contributions/72216/">Indico</a><a class="badge" href="https://indico.global/event/8004/contributions/72216/attachments/35368/65930/PPC2024_CH.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-07-05">5 Jul 2024</time><div>
+        <p class="title">The new physics potential of free neutron-antineutron oscillations at the ESS</p>
+        <p class="extra">Invited plenary · LLP 2024, University of Tokyo, Japan</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/1381368/contributions/5938717/">Indico</a><a class="badge" href="https://indico.cern.ch/event/1381368/contributions/5938717/attachments/2891108/5067984/LLP_CH_2024.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-06">Jun 2024</time><div>
+        <p class="title">Lepton Number Violation Beyond Dimension 5 Weinberg Operator</p>
+        <p class="extra">Invited plenary · Bled 2024: International Workshop on Lepton Number Violation, Slovenia</p>
+        <div class="links"><a class="badge" href="https://indico.ijs.si/event/1998/contributions/5938/">Indico</a><a class="badge" href="https://indico.ijs.si/event/1998/contributions/5938/attachments/1966/2885/Bled_2024_CH%20Chandan%20Hati.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-01">Jan 2024</time><div>
+        <p class="title">Neutrinos and Effective Field Theories</p>
+        <p class="extra">Invited discussion leader · WHEPP XVII, IIT Gandhinagar, India</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/1362069/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2022-08">Aug–Sep 2022</time><div>
+        <p class="title">Neutron-antineutron oscillations as a probe of high-scale baryogenesis</p>
+        <p class="extra">Invited discussion leader · MATTER2022: What’s the Matter?, MITP, JGU Mainz, Germany</p>
+        <div class="links"><a class="badge" href="https://indico.mitp.uni-mainz.de/event/268/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2020-09">Sep 2020</time><div>
+        <p class="title">A recette for combined explanation of anomalies in <sup>8</sup>Be nuclear transitions and (<i>g</i> − 2) of electron and muon</p>
+        <p class="extra">Invited plenary · Anomalies-2020, IIT Hyderabad, India</p>
+        <div class="links"><a class="badge" href="https://people.iith.ac.in/anomalies19/anomalies2020.html">Conference</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2019-03">Mar 2019</time><div>
+        <p class="title"><i>b</i> → <i>s</i> anomalies, neutrino masses, dark matter and charged lepton flavour violation</p>
+        <p class="extra">Invited plenary · Moriond Electroweak 2019, La Thuile, Italy</p>
+        <div class="links"><a class="badge" href="https://moriond.in2p3.fr/2019/EW/">Conference</a></div>
+      </div></li>
+    </ol>
+
+    <h3>Other plenary and contributed talks</h3>
+    <ol class="list" id="list-contributed">
+      <li class="item talk"><time datetime="2024-12">Dec 2024</time><div>
+        <p class="title">Heavy neutrino magnetic moments and LLP Searches</p>
+        <p class="extra">Contributed · DISCRETE 2024, Ljubljana, Slovenia</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/1395905/contributions/6223264/">Indico</a><a class="badge" href="https://indico.cern.ch/event/1395905/contributions/6223264/attachments/2979807/5246512/C_hati_Discrete24.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2023-03">Mar 2023</time><div>
+        <p class="title">Closing in on the lepton number violating dimension-7 SMEFT Operators</p>
+        <p class="extra">Selected plenary · CERN Neutrino Platform Pheno Week 2023, CERN, Switzerland</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/1210319/contributions/5267460/">Indico</a><a class="badge" href="https://indico.cern.ch/event/1210319/contributions/5267460/attachments/2610202/4509523/Hati_CNPW_23.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2022-06-30">30 Jun 2022</time><div>
+        <p class="title">A novel window into Dirac vs. Majorana nature of neutrinos using CEνNS experiments</p>
+        <p class="extra">Contributed · FLASY 2022, Lisbon, Portugal</p>
+        <div class="links"><a class="badge" href="https://indico.global/event/8954/contributions/86216/">Indico</a><a class="badge" href="https://indico.global/event/8954/contributions/86216/attachments/40235/74869/CH_FLASY22_pdf.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2021-09-21">21 Sep 2021</time><div>
+        <p class="title">Probing Dirac vs Majorana nature of neutrinos at CEνNS experiments</p>
+        <p class="extra">Contributed · DESY Theory Workshop 2021, Hamburg, Germany</p>
+        <div class="links"><a class="badge" href="https://indico.desy.de/event/26540/contributions/109963/">Indico</a><a class="badge" href="https://indico.desy.de/event/26540/contributions/109963/attachments/68726/86919/CH_CEvNS_DTW_2021.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2021-08">Aug–Sep 2021</time><div>
+        <p class="title">Neutron-antineutron oscillations as a probe of baryogenesis</p>
+        <p class="extra">Contributed · TAUP 2021, online (hosted by IFIC, València)</p>
+        <div class="links"><a class="badge" href="https://indico.ific.uv.es/event/6178/contributions/15690/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2021-08-25">25 Aug 2021</time><div>
+        <p class="title">Can CEνNS experiments probe Dirac vs Majorana nature of neutrinos?</p>
+        <p class="extra">Contributed · SUSY 2021, online</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/875077/contributions/4483885/">Indico</a><a class="badge" href="https://indico.cern.ch/event/875077/contributions/4483885/attachments/2298001/3908311/CH_CEvNS_SUSY_2021.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2021-07">Jul 2021</time><div>
+        <p class="title">Distinguishing Dirac vs Majorana Neutrinos at CEνNS experiments</p>
+        <p class="extra">Contributed · EPS-HEP 2021, online (DESY / University of Hamburg)</p>
+        <div class="links"><a class="badge" href="https://indico.desy.de/event/28202/contributions/105947/">Indico</a><a class="badge" href="https://indico.desy.de/event/28202/contributions/105947/attachments/67341/83680/CH_CEvNS_EPS_2021.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2020-09">Sep 2020</time><div>
+        <p class="title">Probing baryogenesis using synergy between <i>n</i> − <i>n̄</i> oscillation and collider searches</p>
+        <p class="extra">Contributed · DESY Virtual Theory Forum 2020, online</p>
+        <div class="links"><a class="badge" href="https://indico.desy.de/event/25488/contributions/57246/">Indico</a><a class="badge" href="https://indico.desy.de/event/25488/contributions/57246/attachments/37015/46273/Desy_VTF_C_Hati.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2018-05">May–Jun 2018</time><div>
+        <p class="title">Reconciling B-decay anomalies with neutrino masses, dark matter and flavour violation</p>
+        <p class="extra">Contributed · MASS 2018, CP3-Origins, SDU, Odense, Denmark</p>
+        <div class="links"><a class="badge" href="https://listas.if.ufrj.br/pipermail/altasenergias/2018-March/000643.html">Announcement</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2018-04">Apr 2018</time><div>
+        <p class="title">Reconciling B-decay anomalies with neutrino masses, dark matter and flavour violation</p>
+        <p class="extra">Contributed · RPP 2018, LPNHE, Paris, France</p>
+        <div class="links"><a class="badge" href="https://indico.cern.ch/event/703829/contributions/2949674/">Indico</a><a class="badge" href="https://indico.cern.ch/event/703829/contributions/2949674/attachments/1632498/2603427/CH_RPP.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2016-12">Dec 2016</time><div>
+        <p class="title">331 Models and Grand Unification: From Minimal SU(5) to Minimal SU(6)</p>
+        <p class="extra">Contributed · XXII DAE-BRNS High Energy Physics Symposium, University of Delhi, India</p>
+        <div class="links"><a class="badge" href="https://inspirehep.net/conferences/1507924">Conference</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2016-05-25">25 May 2016</time><div>
+        <p class="title">Left-Right Symmetric Models in light of new physics signals and leptogenesis</p>
+        <p class="extra">Contributed · PLANCK 2016, València, Spain</p>
+        <div class="links"><a class="badge" href="https://indico.ific.uv.es/event/2534/contributions/2822/">Indico</a><a class="badge" href="https://indico.ific.uv.es/event/2534/contributions/2822/attachments/2340/2619/CHati_PLANK2016.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2015-10-14">14 Oct 2015</time><div>
+        <p class="title">Hints for a TeV scale <i>W</i><sub><i>R</i></sub> at the LHC and constraints on leptogenesis</p>
+        <p class="extra">Plenary · AAPCOS 2015, Saha Institute of Nuclear Physics, Kolkata, India</p>
+        <div class="links"><a class="badge" href="https://indico.global/event/7982/contributions/71337/">Indico</a><a class="badge" href="https://indico.global/event/7982/contributions/71337/attachments/34945/65279/AAPCOS_chandan_hati.pdf">Slides</a></div>
+      </div></li>
+    </ol>
+
+    <h3>Seminars and colloquia</h3>
+    <ol class="list" id="list-seminars">
+      <li class="item talk"><time datetime="2025-03-13">13 Mar 2025</time><div>
+        <p class="title">Light New Physics and Exotic Nucleon Decays</p>
+        <p class="extra">Theory seminar · Nikhef, Amsterdam, Netherlands</p>
+        <div class="links"><a class="badge" href="https://indico.nikhef.nl/event/6431/">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-06-28">28 Jun 2024</time><div>
+        <p class="title">Nonstandard Nucleon Decays</p>
+        <p class="extra">Seminar · Jožef Stefan Institute, Ljubljana, Slovenia</p>
+        <div class="links"><a class="badge" href="https://indico.ijs.si/event/2173/">Indico</a><a class="badge" href="https://indico.ijs.si/event/2173/attachments/1971/2892/IJS_2024_CH_pdf.pdf">Slides</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-06-12">12 Jun 2024</time><div>
+        <p class="title">Effective Field Theory Approach to Phenomenology of Physics Beyond the Standard Model</p>
+        <p class="extra">Seminar · IACS, Kolkata, India</p>
+        <div class="links"><a class="badge" href="https://iacs.res.in/">Host</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2024-01-22">22 Jan 2024</time><div>
+        <p class="title">An Effective Field Theory Approach to Neutrino masses and Baryogenesis</p>
+        <p class="extra">Seminar · IACS, Kolkata, India</p>
+        <div class="links"><a class="badge" href="https://iacs.res.in/modules/seminar/images/fileupload_19-01-245170.pdf">Programme</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2022-06-23">23 Jun 2022</time><div>
+        <p class="title">Low-energy probes for Dirac vs. Majorana neutrinos beyond 0νββ decay</p>
+        <p class="extra">Online seminar · Sydney Consortium for Particle Physics and Cosmology (Sydney-CPPC), Australia</p>
+        <div class="links"><a class="badge" href="https://indico.global/e/12785">Indico</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2021-11-26">26 Nov 2021</time><div>
+        <p class="title">Low-energy baryon number violation as a probe for baryogenesis mechanisms</p>
+        <p class="extra">Majorana–Raychaudhuri Seminar · INFN / University of Salerno and PAMU, ISI Kolkata</p>
+        <div class="links"><a class="badge" href="https://sites.google.com/view/kolkata-salernojointactivities/past-seminars-2021-2023">Seminar archive</a></div>
+      </div></li>
+      <li class="item talk"><time datetime="2019-10-24">24 Oct 2019</time><div>
+        <p class="title">Hunting new physics using lepton universality, flavour and number violation</p>
+        <p class="extra">Colloquium · MLL-Kolloquium, LMU and TUM, Munich, Germany</p>
+        <div class="links"><a class="badge" href="https://indico.ph.tum.de/category/12/">Seminar archive</a></div>
+      </div></li>
+    </ol>
+  </div>
+</section>
+</div>
+
+<div class="page" id="page-funding" data-title="Funding · Chandan Hati">
+<section id="funding-s">
+  <div class="wrap">
+    <h2>Funding</h2>
+    <p class="pi-line"><strong>Principal Investigator</strong> of a CDEIGENT research project (Generalitat Valenciana, Plan Gen-T) at IFIC <span class="when">· since 2023</span></p>
+    <div class="table-wrap">
+      <table>
+        <colgroup><col style="width:12%"><col style="width:31%"><col style="width:14%"><col style="width:17%"><col style="width:26%"></colgroup>
+        <thead><tr><th>Years</th><th>Grant</th><th>Role</th><th>Amount</th><th>Research lines</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="yrs" data-label="Years">2023–present</td>
+            <td data-label="Grant">CDEIGENT, Plan Gen-T, Generalitat Valenciana<span class="sub">CIDEIG/2022/16 · IFIC</span></td>
+            <td data-label="Role"><span class="pill pi">PI</span></td>
+            <td data-label="Amount">€55,000 + €30,000 per year</td>
+            <td data-label="Research lines">Neutrino model building and effective field theory; lepton and baryon number violation; flavour physics; baryogenesis</td>
+          </tr>
+          <tr>
+            <td class="yrs" data-label="Years">2024–2028</td>
+            <td data-label="Grant">Severo Ochoa Centre of Excellence, AEI<span class="sub">CEX2023-001292-S · IFIC · PI: Verónica Sanz</span></td>
+            <td data-label="Role"><span class="pill pr">Participating researcher</span></td>
+            <td data-label="Amount">€4.5 million (institutional)</td>
+            <td data-label="Research lines">L2 neutrino physics; L4 astroparticles, dark matter and cosmology</td>
+          </tr>
+          <tr>
+            <td class="yrs" data-label="Years">2024–2027</td>
+            <td data-label="Grant">Astroparticles and High-Energy Physics, AEI<span class="sub">PID2023-147306NB-I00 · IFIC · PI: Martin Hirsch</span></td>
+            <td data-label="Role"><span class="pill pr">Participating researcher</span></td>
+            <td class="amt" data-label="Amount">€249,000</td>
+            <td data-label="Research lines">Neutrino physics</td>
+          </tr>
+          <tr>
+            <td class="yrs" data-label="Years">2023–2024</td>
+            <td data-label="Grant">Astroparticles and High-Energy Physics, AEI<span class="sub">PID2020-113775GB-I00 · IFIC · PI: Martin Hirsch</span></td>
+            <td data-label="Role"><span class="pill pr">Participating researcher</span></td>
+            <td class="amt" data-label="Amount">€176,660</td>
+            <td data-label="Research lines">Neutrino physics</td>
+          </tr>
+          <tr>
+            <td class="yrs" data-label="Years">2021–2022</td>
+            <td data-label="Grant">CRC 1258 “Neutrinos and Dark Matter in Astro- and Particle Physics”, DFG<span class="sub">TUM · Area N03 PIs: Alejandro Ibarra, Björn Garbrecht, Julia Harz</span></td>
+            <td data-label="Role"><span class="pill pr">Participating researcher in funding proposal defence</span></td>
+            <td data-label="Amount">€11,253,600 (institutional, 2021–2024 phase)</td>
+            <td data-label="Research lines">Confronting neutrino-mass models with cosmology and terrestrial experiments</td>
+          </tr>
+          <tr>
+            <td class="yrs" data-label="Years">2019–2022</td>
+            <td data-label="Grant">Emmy Noether group, DFG<span class="sub">Project 400234416 · TUM · PI: Julia Harz</span></td>
+            <td data-label="Role"><span class="pill pr">Participating researcher</span></td>
+            <td class="amt" data-label="Amount">€1,394,000</td>
+            <td data-label="Research lines">BSM phenomenology; neutrino physics; baryogenesis; effective and thermal field theory</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted" style="margin-top:12px">Fellowships: InvisiblesPlus visiting fellowship, Kavli IPMU, Tokyo (2018); PRL / Department of Space research fellowships (2013–2016); ICTP visiting fellowship (2015).</p>
+  </div>
+</section>
+</div>
+
+<div class="page" id="page-mentoring" data-title="Mentoring and community service · Chandan Hati">
+<section id="mentoring-s">
+  <div class="wrap">
+    <h2>Mentoring and community service</h2>
+
+    <h3>Supervision</h3>
+    <ul class="clean theses">
+      <li><strong>PhD co-supervision</strong>, Ana Martín-Galán, IFIC <span class="when">· since 2023</span><span class="topic">Astroparticle and laboratory probes of neutrinos with effective field theory methods</span></li>
+      <li><strong>Master's thesis</strong>, Victor Dumenil, ULB <span class="when">· 2023</span><span class="topic">History of the Early Universe and Boltzmann Equations</span></li>
+      <li><strong>Master's thesis</strong> (co-supervised), Florian Heger, TU Munich <span class="when">· 2022</span><span class="topic">Probing Leptogenesis with Gravitational Waves</span></li>
+      <li><strong>Bachelor's thesis</strong> (co-supervised), Jonas Lang, TU Munich <span class="when">· 2020</span><span class="topic">Aspects of Leptogenesis: a Case Study for a Scotogenic Model with Type-II Seesaw</span></li>
+      <li><strong>Visiting PhD students</strong>: Patrick Adolf (TU Dortmund), IFIC <span class="when">· 2026</span>; Fiona Kirk, LPC Clermont, InvisiblesPlus visit (co-supervised) <span class="when">· 2019</span></li>
+    </ul>
+
+    <h3>Close collaboration and mentoring</h3>
+    <p class="name-list"><strong>Kåre Fridell</strong> (PhD TU Munich, 2022; now Chalmers University of Technology), <strong>Jonathan Kriewald</strong> (PhD LPC Clermont, 2022; now Jožef Stefan Institute, Ljubljana), <strong>Patrick D. Bolton</strong> (PhD UCL, 2021; now Jožef Stefan Institute, Ljubljana)</p>
+
+    <h3>Community service</h3>
+    <ul class="clean">
+      <li><strong>European convener</strong>, <a href="https://indico-tdli.sjtu.edu.cn/event/4693/page/272-organizing-committee">NuFact</a> Working Group 5, Neutrinos beyond PMNS <span class="when">· since 2026</span></li>
+      <li><strong>Co-organiser</strong>, <a href="https://indico.cern.ch/event/1441321/">LLP2025</a>, 15th Workshop of the Long-Lived Particle Community, IFIC <span class="when">· June 2025</span></li>
+      <li><strong>Referee</strong> for Physical Review Letters, Physical Review D, JHEP, Nuclear Physics B, European Physical Journal C and other journals</li>
+      <li><strong>Teaching</strong>: tutor and co-examiner, The Standard Model of Fundamental Interactions, ULB <span class="when">· 2022/23</span></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<div class="page" id="page-contact" data-title="Contact · Chandan Hati">
+<section id="contact-s">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <address>
+        <strong>Instituto de Física Corpuscular (IFIC)</strong><br>
+        CSIC – Universitat de València<br>
+        C/ Catedrático José Beltrán 2<br>
+        E-46980 Paterna (València), Spain
+      </address>
+      <p>
+        Email: <a data-email="show" href="#contact">chandan [at] ific.uv.es</a><br>
+        <a href="https://inspirehep.net/authors/1422120">INSPIRE</a> ·
+        <a href="https://orcid.org/0000-0003-4033-0082">ORCID</a>
+      </p>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Chandan Hati · Last updated November 2026</div>
+</footer>
+
+<script>
+(function () {
+  // Email address is assembled here so it is not visible to simple spam crawlers.
+  var user = "chandan", domain = "ific.uv.es";
+  document.querySelectorAll("[data-email]").forEach(function (a) {
+    a.href = "mailto:" + user + "@" + domain;
+    if (a.getAttribute("data-email") === "show") a.textContent = user + "@" + domain;
+  });
+
+  // Pages: show one page at a time; deep links like #publications or #J4 work.
+  var root = document.documentElement; root.classList.add("js");
+  var pages = Array.prototype.slice.call(document.querySelectorAll(".page"));
+  var navLinks = document.querySelectorAll(".topnav a");
+  function route() {
+    var id = decodeURIComponent(location.hash.slice(1)) || "home";
+    var page = document.getElementById("page-" + id), target = null;
+    if (!page) { target = document.getElementById(id); page = target ? target.closest(".page") : null; }
+    if (!page) { page = pages[0]; target = null; }
+    var name = page.id.replace("page-", "");
+    pages.forEach(function (p) { p.classList.toggle("active", p === page); });
+    navLinks.forEach(function (a) {
+      if (a.getAttribute("href") === "#" + name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    document.title = page.getAttribute("data-title") || document.title;
+    if (target) target.scrollIntoView({behavior: "smooth", block: "start"});
+    else window.scrollTo({top: 0, left: 0, behavior: "instant"});
+  }
+  // Counts at the top of Publications follow the number of entries in each list.
+  document.querySelectorAll("[data-count]").forEach(function (b) {
+    var list = document.getElementById("list-" + b.getAttribute("data-count"));
+    if (list) b.textContent = list.querySelectorAll(":scope > li").length;
+  });
+  // Links such as [J4] show the current label of the paper they point to.
+  document.querySelectorAll("a.ref").forEach(function (a) {
+    var li = document.getElementById(a.getAttribute("href").slice(1));
+    var list = li && li.parentElement;
+    if (list && list.hasAttribute("data-prefix")) {
+      a.textContent = "[" + list.getAttribute("data-prefix") + (Array.prototype.indexOf.call(list.children, li) + 1) + "]";
+    }
+  });
+  window.addEventListener("hashchange", route);
+  window.addEventListener("load", route);
+  route();
+})();
+</script>
+</body>
+</html>
